@@ -1,44 +1,9 @@
 proton.me
-;; Invalid option 
-
-; <<>> DiG 9.10.6 <<>> + short proton.me
-;; global options: +cmd
-;; Got answer:
-;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 43416
-;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1
-
-;; OPT PSEUDOSECTION:
-; EDNS: version: 0, flags:; udp: 512
-;; QUESTION SECTION:
-;short.				IN	A
-
-;; AUTHORITY SECTION:
-.			3600	IN	SOA	a.root-servers.net. nstld.verisign-grs.com. 2026122203 1800 900 604800 86400
-
-;; Query time: 16 msec
-;; SERVER: 192.168.1.1#53(192.168.1.1)
-;; WHEN: Wed Dec 23 12:54:38 AEDT 2026
-;; MSG SIZE  rcvd: 109
-
-;; Got answer:
-;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 60740
-;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1
-
-;; OPT PSEUDOSECTION:
-; EDNS: version: 0, flags:; udp: 512
-;; QUESTION SECTION:
-;proton.me.			IN	A
-
-;; ANSWER SECTION:
-proton.me.		602	IN	A	185.70.42.45
-
-;; Query time: 23 msec
-;; SERVER: 192.168.1.1#53(192.168.1.1)
-;; WHEN: Wed Dec 23 12:54:38 AEDT 2026
-;; MSG SIZE  rcvd: 54
+185.70.42.45
 
 google.com
 142.250.183.46
+
 youtube.com
 142.251.155.4
 142.251.150.4
@@ -48,7 +13,11 @@ youtube.com
 142.251.153.4
 142.251.156.4
 142.251.157.4
+
 chatgpt.com
 104.18.32.47
 172.64.155.209
-saarathiacademy.com
+
+saarathiacademy.com.np
+104.21.15.51
+172.67.161.181
