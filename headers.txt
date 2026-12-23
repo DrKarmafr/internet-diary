@@ -1,0 +1,114 @@
+proton.me
+HTTP/2 200 
+accept-ranges: bytes
+cache-control: public, max-age=120, s-maxage=120, must-revalidate
+content-type: text/html; charset=utf-8
+date: Wed, 23 Dec 2026 02:50:02 GMT
+etag: "a57f-6633a319b3b20"
+last-modified: Tue, 22 Dec 2026 14:57:31 GMT
+set-cookie: [Redacted]; Path=/; HttpOnly; SameSite=None; Secure; Max-Age=7776000
+set-cookie: [Redacted]; Path=/; SameSite=None; Secure; Max-Age=7776000
+vary: Accept-Encoding
+age: 26
+content-security-policy: default-src 'self'; media-src https://static.zdassets.com https://res.cloudinary.com https://pmecdn.protonweb.com; connect-src 'self' wss: https://protonmail.zendesk.com https://ekr.zdassets.com blob: https://account.proton.me https://reports.proton.me https://telemetry.proton.me https://*.algolia.net https://*.algolianet.com https://go.getproton.me https://noembed.com https://boards-api.greenhouse.io https://proton.me https://*.paypal.com https://*.paypalobjects.com https://growth.proton.me https://tiles.openfreemap.org; script-src 'self' blob: 'unsafe-eval' 'unsafe-inline'  https://static.zdassets.com https://pmecdn.protonweb.com https://www.youtube.com https://platform.twitter.com https://*.paypal.com https://*.paypalobjects.com; style-src 'self' 'unsafe-inline' https://pmecdn.protonweb.com https://*.paypal.com https://*.paypalobjects.com; font-src 'self' https://pmecdn.protonweb.com; img-src 'self' data: blob: https:; frame-src 'self' data: blob: https://www.youtube-nocookie.com https://platform.twitter.com https://*.paypal.com https://*.paypalobjects.com; object-src 'self' data: blob:; child-src 'self' data: blob: https://*.paypal.com https://*.paypalobjects.com; report-uri https://reports.proton.me/reports/csp; frame-ancestors 'self' https://*.proton.me;
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+public-key-pins-report-only: pin-sha256="CT56BhOTmj5ZIPgb/xD5mH8rY3BLo/MlhP7oPyJUEDo="; pin-sha256="35Dx28/uzN3LeltkCBQ8RHK0tlNSa2kCpCRGNp34Gxc="; report-uri="https://reports.proton.me/reports/tls"
+x-content-type-options: nosniff
+x-xss-protection: 0
+referrer-policy: strict-origin-when-cross-origin
+x-permitted-cross-domain-policies: none
+onion-location: https://protonmailrmez3lotccipshtkleegetolb73fuirgj7r4o4vfu7ozyd.onion/
+
+google.com
+HTTP/2 301 
+location: https://www.google.com/
+content-type: text/html; charset=UTF-8
+content-security-policy-report-only: object-src 'none';base-uri 'self';script-src 'nonce-YpZhI0W-EjJyQB5FRBRaOQ' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;report-uri https://csp.withgoogle.com/csp/gws/other-hp
+date: Wed, 23 Dec 2026 02:50:35 GMT
+expires: Fri, 22 Jan 2027 02:50:35 GMT
+cache-control: public, max-age=2592000
+server: gws
+content-length: 220
+x-xss-protection: 0
+x-frame-options: SAMEORIGIN
+alt-svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+
+youtube.com
+HTTP/2 301 
+content-type: application/binary
+x-content-type-options: nosniff
+expires: Wed, 23 Dec 2026 02:50:41 GMT
+date: Wed, 23 Dec 2026 02:50:41 GMT
+cache-control: private, max-age=31536000
+location: https://www.youtube.com/
+content-length: 0
+p3p: CP="This is not a P3P policy! See g.co/p3phelp for more info."
+x-frame-options: SAMEORIGIN
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+origin-trial: AmhMBR6zCLzDDxpW+HfpP67BqwIknWnyMOXOQGfzYswFmJe+fgaI6XZgAzcxOrzNtP7hEDsOo1jdjFnVr2IdxQ4AAAB4eyJvcmlnaW4iOiJodHRwczovL3lvdXR1YmUuY29tOjQ0MyIsImZlYXR1cmUiOiJXZWJWaWV3WFJlcXVlc3RlZFdpdGhEZXByZWNhdGlvbiIsImV4cGlyeSI6MTc1ODA2NzE5OSwiaXNTdWJkb21haW4iOnRydWV9
+origin-trial: AiDEBptUfVeO93q48VdVMe/ubupazdAl8AaHP+NBzdnW8quUcHdzJUyGSfrmtpKJu7EOvwRp9ug2rEo3XU+WMAMAAAB2eyJvcmlnaW4iOiJodHRwczovL3lvdXR1YmUuY29tOjQ0MyIsImZlYXR1cmUiOiJEZXZpY2VCb3VuZFNlc3Npb25DcmVkZW50aWFsczIiLCJleHBpcnkiOjE3NzQzMTA0MDAsImlzU3ViZG9tYWluIjp0cnVlfQ==
+origin-trial: Ao9lPbOYlYWEB+SVHe5mV2bIoTe0cN+xJ2b6VhNakYPBFQ5MGU1Eg+nxeSLMbqnFlr2xj72d2bsU3ei2gfOpKg8AAABreyJvcmlnaW4iOiJodHRwczovL3lvdXR1YmUuY29tOjQ0MyIsImZlYXR1cmUiOiJDb25uZWN0aW9uQWxsb3dsaXN0IiwiZXhwaXJ5IjoxNzg4ODI1NjAwLCJpc1N1YmRvbWFpbiI6dHJ1ZX0=
+permissions-policy: ch-ua-arch=*, ch-ua-bitness=*, ch-ua-full-version=*, ch-ua-full-version-list=*, ch-ua-model=*, ch-ua-wow64=*, ch-ua-form-factors=*, ch-ua-platform=*, ch-ua-platform-version=*
+cross-origin-opener-policy: same-origin-allow-popups; report-to="youtube_main"
+accept-ch: Sec-CH-Viewport-Width, Sec-CH-DPR, Device-Memory
+vary: Sec-CH-Viewport-Width, Sec-CH-DPR, Device-Memory
+content-security-policy: base-uri 'self';object-src 'none';script-src 'nonce-vBz5pNC0tJwIVtPhAOy8mA' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_main/strict
+content-security-policy: require-trusted-types-for 'script'
+report-to: {"group":"youtube_main","max_age":2592000,"endpoints":[{"url":"https://csp.withgoogle.com/csp/report-to/youtube_main"}]}
+server: ESF
+x-xss-protection: 0
+set-cookie: __Secure-YNID=[Redacted]; path=/; domain=.youtube.com; Secure; HttpOnly; SameSite=none
+alt-svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+
+chatgpt.com
+HTTP/2 200 
+date: Wed, 23 Dec 2026 02:50:47 GMT
+content-type: text/html; charset=utf-8
+x-powered-by: Express
+cache-control: private, no-store
+server-timing: page_load_auth;dur=0.72
+server-timing: page_load_statsig;dur=42.60
+server-timing: page_load_bootstrap;dur=47.69
+server-timing: page_load_ssr_shell;dur=53.65
+content-security-policy: default-src 'self'; script-src 'nonce-d3bc867d-b0b9-4899-bebd-302221b18413' 'self' 'sha256-0qPQ8TbRMhIKuxrQHW6yy8DsXNh2it03McoHfWW1F7w=' 'sha256-Z5we4+MWtdDkWs67HhZwjrbqNxc9ymzHYfHGNEF7JoM=' 'wasm-unsafe-eval' https://*.chatgpt.com https://*.chatgpt.com/ https://*.js.stripe.com https://*.oaistatic.com https://accounts.google.com/gsi/client https://cdn.plaid.com/link/v2/stable/link-initialize.js https://cdn.withpersona.com https://chatgpt.com https://chatgpt.com/ https://js.stripe.com https://oaistatic.com https://snc.apps.openai.com wss://*.chatgpt.com wss://*.chatgpt.com/; script-src-elem 'nonce-d3bc867d-b0b9-4899-bebd-302221b18413' 'self' 'sha256-0qPQ8TbRMhIKuxrQHW6yy8DsXNh2it03McoHfWW1F7w=' 'sha256-Z5we4+MWtdDkWs67HhZwjrbqNxc9ymzHYfHGNEF7JoM=' 'sha256-eMuh8xiwcX72rRYNAGENurQBAcH7kLlAUQcoOri3BIo=' 'sha384-Sr5xwyR0H5rcDXa7/iDJDM3qBBvtHuR97A8ELbd+DFBDi32Caf72to9UVqvI8R95' auth0.openai.com challenges.cloudflare.com https://*.chatgpt.com https://*.chatgpt.com/ https://*.js.stripe.com https://*.oaistatic.com https://analytics.tiktok.com https://bat.bing.com https://cdn.openaimerge.com/initialize.js https://cdn.plaid.com/link/v2/stable/link-initialize.js https://cdn.platform.openai.com https://cdn.withpersona.com https://chatgpt.com https://chatgpt.com/ https://connect.facebook.net https://docs.google.com https://js.live.net/v7.2/OneDrive.js https://js.stripe.com https://oaistatic.com https://pixel-config.reddit.com https://sc-static.net/scevent.min.js https://snap.licdn.com https://snc.apps.openai.com https://www-onepick-opensocial.googleusercontent.com https://www.redditstatic.com wss://*.chatgpt.com wss://*.chatgpt.com/; img-src * blob: data:; style-src 'self' 'unsafe-inline' blob: https://*.chatgpt.com https://*.chatgpt.com/ https://*.oaistatic.com https://accounts.google.com/gsi/style https://chatgpt.com https://chatgpt.com/ https://oaistatic.com https://snc.apps.openai.com wss://*.chatgpt.com wss://*.chatgpt.com/; font-src 'self' data: https://*.oaistatic.com https://cdn.openai.com https://fonts.gstatic.com; connect-src 'self' *.blob.core.windows.net *.oaiusercontent.com api.mapbox.com blob: browser-intake-datadoghq.com events.mapbox.com https://*.chatgpt.com https://*.chatgpt.com/ https://*.chatgpt.site/_internal/sites/session-bootstrap https://*.chatgpt.site/_portals/web-session https://*.oaistatic.com https://*.us.sentry.io https://accounts.google.com https://analytics.tiktok.com https://api.atlassian.com https://api.oaistatsig.com https://api.onedrive.com https://api.stripe.com https://bat.bing.com https://bzr.openai.com https://cdn.openai.com/beacons/ https://cdn.openai.com/chatgpt/clients/bazaar/ https://cdn.openai.com/common/fonts/openai-sans/v2/openai-sans-regular.full.typeface.json https://cdn.openai.com/emojibase/ https://cdn.openai.com/pdf/ https://cdn.platform.openai.com https://chatgpt.com https://chatgpt.com/ https://checkpoints-au.files.openai.com https://checkpoints-eu.files.openai.com https://checkpoints-gb.files.openai.com https://checkpoints-in.files.openai.com https://checkpoints-jp.files.openai.com https://checkpoints-kr.files.openai.com https://checkpoints-sg.files.openai.com https://checkpoints-us.files.openai.com https://content.googleapis.com https://docs.google.com https://events.statsigapi.net https://featuregates.org https://graph.microsoft.com https://images.openai.com https://js.verygoodvault.com https://js3.verygoodvault.com https://oaistatic.com https://partner.spotify.dev/v1/playback-activity/subscription https://pixel-config.reddit.com https://production.plaid.com https://px.ads.linkedin.com/ https://quota.browser-intake-datadoghq.com https://realtime.chatgpt-staging.com https://realtime.chatgpt.com https://sandbox.plaid.com https://snc.apps.openai.com https://test-drive-20-1053047382554.us-central1.run.app https://tr.snapchat.com/p https://transceiver.api.openai.com https://transceiver.api.openai.org https://us.sentry.io https://vgs-collect-keeper.apps.verygood.systems https://www.facebook.com/tr/ https://www.googleadservices.com https://www.googleapis.com https://www.googletagmanager.com https://www.redditstatic.com statsigapi.net wss://*.chatgpt.com wss://*.chatgpt.com/ wss://*.webpubsub.azure.com wss://chatgpt.com wss://dealer.g2.spotify.com wss://pages-realtime.gateway.unified-0.api.openai.com wss://pages-realtime.gateway.unified-119.api.openai.com wss://pages-realtime.gateway.unified-15.api.openai.com wss://pages-realtime.gateway.unified-190.api.openai.com wss://pages-realtime.gateway.unified-23.api.openai.com wss://pages-realtime.gateway.unified-40.api.openai.com wss://pages-realtime.gateway.unified-72.api.openai.com wss://pages-realtime.gateway.unified-75.api.openai.com wss://pages-realtime.gateway.unified-8.api.openai.com wss://pages-realtime.gateway.unified-80.api.openai.com wss://pages-realtime.gateway.unified-82.api.openai.com wss://pages-realtime.gateway.unified-88.api.openai.com wss://pages-realtime.gateway.unified-94.api.openai.com; frame-src 'self' challenges.cloudflare.com https://*.chatgpt.site https://*.embed.chatgpt.site https://*.js.stripe.com https://*.sharepoint.com https://*.web-sandbox.oaiusercontent.com https://*.withpersona.com https://504-SWE-347.mktoweb.com https://accounts.google.com/gsi https://accounts.google.com/gsi/iframe/select https://auth.openai.com https://cdn.openaimerge.com https://cdn.plaid.com https://cdn.platform.openai.com https://codepen.io https://content.googleapis.com https://docs.google.com https://drive.google.com https://embed.apple-mapkit.com/v1/embed https://file-frame.oaistatic.com https://hooks.stripe.com https://js.stripe.com https://js.verygoodvault.com https://js3.verygoodvault.com https://mfe.prod.us-exp-api.experiancs.com https://mfe.uat.us-exp-api.experiancs.com https://onedrive.live.com https://openai.launchgiftcards.com https://services.sheerid.com https://web-sandbox.oaiusercontent.com https://www.facebook.com/tr/ https://www.google.com/maps https://www.google.com/maps/embed js.stripe.com player.vimeo.com www.youtube.com; worker-src 'self' blob:; media-src 'self' *.oaiusercontent.com blob: https: https://cdn.oaistatic.com https://cdn.openai.com https://persistent.oaistatic.com; frame-ancestors 'self' chrome-extension://hehggadaopoacecdllhhajmbjkdcmajg chrome-extension://iaiigpefkbhgjcmcmffmfkpmhemdhdnj chrome-extension://lfkehkpjohcoelkpembgemeipeppanef chrome-extension://odlomjlbamekndcpllcnffbgeohgkmjh; base-uri 'none'; report-to chatgpt-csp; report-uri https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token
+content-security-policy-report-only: form-action 'self'; report-to chatgpt-csp; report-uri https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token, script-src-elem 'nonce-d3bc867d-b0b9-4899-bebd-302221b18413' https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/workers/dictation-audio-worklet.b228fba7.js https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/workers/realtime-buffered-audio-worklet.2d720b6a.js https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/workers/vad-audio-frame-processor.617131e7.js 'nonce-5ca37dcc-f6f8-4a44-98d2-2cd702a17287'
+cross-origin-opener-policy: same-origin-allow-popups
+link: </cdn/assets/startup-v2/optimized/assets/e8320a4d7f91.css>; rel=preload; as=style, </cdn/assets/startup-v2/optimized/assets/18ec90462826.css>; rel=preload; as=style, </cdn/assets/startup-v2/optimized/assets/ef46db3751d8.css>; rel=preload; as=style
+report-to: {"group":"chatgpt-csp","max_age":10886400,"endpoints":[{"url":"https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token"}]}
+reporting-endpoints: chatgpt-csp="https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token"
+x-openai-proxy-wasm: v0.1
+server: cloudflare
+x-content-type-options: nosniff
+cf-cache-status: DYNAMIC
+set-cookie: [Redacted]; Path=/; Domain=chatgpt.com; Max-Age=31104000; SameSite=Lax
+set-cookie: [Redacted]; Path=/; Domain=chatgpt.com; Expires=Wed, 23 Dec 2026 03:20:47 GMT
+set-cookie: [Redacted]; Path=/; Expires=Wed, 23 Dec 2026 03:50:47 GMT
+set-cookie: [Redacted]; Path=/; Domain=chatgpt.com
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+referrer-policy: strict-origin-when-cross-origin
+cf-ray: a6e40f8c8df2f49d-SYD
+
+saarathiacademy.com.np
+HTTP/2 200 
+date: Wed, 23 Dec 2026 02:50:52 GMT
+content-type: text/html; charset=utf-8
+server: cloudflare
+x-dns-prefetch-control: on
+x-xss-protection: 0
+cross-origin-opener-policy: same-origin-allow-popups
+cross-origin-resource-policy: same-site
+content-security-policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://connect.facebook.net https://www.googletagmanager.com https://www.google-analytics.com https://*.clarity.ms https://static.cloudflareinsights.com https://app.saarathiacademy.com.np; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob: https://saarathiacademy.com.np https://*.r2.cloudflarestorage.com https://lh3.googleusercontent.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.facebook.com https://*.fbcdn.net https://www.gstatic.com https://i.ytimg.com https://img.youtube.com https://*.clarity.ms https://c.bing.com; media-src 'self' blob: https://saarathiacademy.com.np https://*.r2.cloudflarestorage.com; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://*.r2.cloudflarestorage.com https://*.supabase.co https://www.facebook.com https://*.clarity.ms wss:; frame-src 'self' blob: https://drive.google.com https://docs.google.com https://meet.google.com https://accounts.google.com https://www.google.com https://www.googletagmanager.com https://www.facebook.com https://web.facebook.com https://www.instagram.com https://www.youtube-nocookie.com https://www.youtube.com https://app.saarathiacademy.com.np; object-src 'none'; base-uri 'self'; form-action 'self' https://saarathiacademy.com.np https://www.saarathiacademy.com.np https://accounts.google.com https://www.facebook.com; frame-ancestors 'self'; upgrade-insecure-requests
+cache-control: public, max-age=0, must-revalidate, stale-while-revalidate=86400
+vary: RSC, Next-Router-State-Tree, Next-Router-Prefetch, Accept-Encoding
+x-nextjs-cache: HIT
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Bw5Y1u66lg9V8JXR57OdiKSSDu3nKvZlwUNm%2Bp9eW9bfcDzUGdBQsYx5BsdeRuVLIq1RYRyA%2BN%2F8wWF2Y1EQ%2FSlMk%2FzW2bWSXgqO6cDgNZNG43%2BStRotENW%2FsKqfxBGyQx6TyipPM0R0"}]}
+strict-transport-security: max-age=31536000; includeSubDomains
+x-frame-options: SAMEORIGIN
+x-content-type-options: nosniff
+referrer-policy: strict-origin-when-cross-origin
+permissions-policy: geolocation=(self), microphone=(self), camera=(self)
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-cache-status: DYNAMIC
+cf-ray: a6e40fab7dbea967-SYD
+alt-svc: h3=":443"; ma=86400
+
