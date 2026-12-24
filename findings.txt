@@ -1,0 +1,54 @@
+1. Proton (proton.me)
+IP address: 185.70.42.45
+Status code: 200 OK
+Header: strict-transport-security
+Meaning: Tells the browser to use HTTPS for secure connections.
+
+2. Google (google.com)
+IP address: 142.250.183.46
+Status code: 301 Moved Permanently
+Header: location
+Meaning: Redirects the browser to https://www.google.com/.
+
+3. YouTube (youtube.com)
+IP addresses:
+142.251.155.4
+142.251.150.4
+142.251.152.4
+142.251.151.4
+142.251.154.4
+142.251.153.4
+142.251.156.4
+142.251.157.4
+Status code: 301 Moved Permanently
+Header: x-frame-options: SAMEORIGIN
+Meaning: Prevents other websites from embedding the page in an iframe.
+
+4. ChatGPT (chatgpt.com)
+IP addresses:
+104.18.32.47
+172.64.155.209
+Status code: 200 OK
+Header: x-powered-by: Express
+Meaning: Indicates that the website uses the Express web framework.
+
+5. Saarathi Academy (saarathiacademy.com.np)
+IP addresses:
+104.21.15.51
+172.67.161.181
+Status code: 200 OK
+Header: server: cloudflare
+Meaning: Indicates that Cloudflare handles the HTTP request before it reaches the origin server.
+
+1. Which site gave you more than one IP address? Why do you think that is?
+
+YouTube returned eight IP addresses, while ChatGPT and Saarathi Academy returned two each. I think they use multiple IP addresses to distribute network traffic, improve performance and maintain availability if one server fails.
+
+2. Which site didn't answer 200? What was the server trying to tell you?
+
+Google and YouTube returned 301 Moved Permanently. Both were telling my browser to use their www addresses instead of the original domain names.
+
+
+3. What was the hardest thing in Week 1, and when did it finally make sense?
+
+The hardest part for me was understanding the HTTP response headers. I could run the curl command, but there was so much information returned that I wasn't sure what was actually important. It started making sense when I compared the responses from different websites and understood why some returned 200 while others returned 301, even though all the websites were working.
