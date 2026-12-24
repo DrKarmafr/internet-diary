@@ -51,4 +51,4 @@ Google and YouTube returned 301 Moved Permanently. Both were telling my browser 
 
 3. What was the hardest thing in Week 1, and when did it finally make sense?
 
-The hardest part for me was understanding the HTTP response headers. I could run the curl command, but there was so much information returned that I wasn't sure what was actually important. It started making sense when I compared the responses from different websites and understood why some returned 200 while others returned 301, even though all the websites were working.
+Understanding HTTP headers was the hardest part, but comparing different website responses helped me understand them.
