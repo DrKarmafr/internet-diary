@@ -1,0 +1,45 @@
+1. IP Address Lookup
+
+Proton
+IP address: 185.70.42.45
+Country: Switzerland
+City: Plan-les-Ouates, Geneva
+Company: Proton AG
+Source: https://ipinfo.io/185.70.42.45
+
+Google
+IP address: 142.250.183.46
+Country: United States
+City: Mountain View, California
+Company: Google LLC
+Source: https://ipinfo.io/142.250.183.46
+
+YouTube
+IP address: 142.251.155.4
+Country: United States
+City: Mountain View, California
+Company: Google LLC
+Source: https://ipinfo.io/142.251.155.4
+
+ChatGPT
+IP address: 104.18.32.47
+Country: United States
+City: San Francisco, California
+Company: Cloudflare, Inc.
+Source: https://ipinfo.io/104.18.32.47
+
+Saarathi Academy
+IP address: 104.21.15.51
+Country: United States
+City: San Francisco, California
+Company: Cloudflare, Inc.
+Source: https://ipinfo.io/104.21.15.51
+
+Was any of them a surprise?
+The IP address alone doesn't tell us where the actual server is located.
+
+What is a CDN?
+content delivery network , servers located in different locations that helps to load faster for the user nearest to the server.
+
+unfamiliar server name:
+GWS (Google web server ) was returned in googles server header which is Google's own web server software used to handle web requests.
