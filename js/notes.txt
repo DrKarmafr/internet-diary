@@ -1,0 +1,20 @@
+Three things that confused me:
+
+1. I was confused about the difference between curl -I and curl -i.
+
+2. I didn't understand why some websites returned 301 instead
+   of 200 even though they were working.
+
+3. I was confused about file paths when running JavaScript
+   files from different directories.
+
+Error I encountered:
+
+Error: Cannot find module '/Users/lowkey/internet-diary/js/js/hello.js'
+Code: MODULE_NOT_FOUND
+
+How I fixed it:
+
+I was already inside the js folder but ran node js/hello.js.
+Node was looking for another js folder. I fixed it by running
+node hello.js instead.
