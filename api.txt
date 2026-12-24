@@ -1,0 +1,26 @@
+GitHub API
+
+Username: DrKarmafr
+Account created: 2025-05-25T11:12:18Z
+Number of public repositories: 4
+
+Nonexistent GitHub user:
+{
+  "message": "Not Found",
+  "documentation_url": "https://docs.github.com/rest",
+  "status": "404"
+}
+
+HTTP Basic Authentication Tests
+
+Test 1: Correct username and password
+Status code: 200 OK
+Meaning: Authentication was successful because the correct credentials were provided.
+
+Test 2: Incorrect password
+Status code: 401 Unauthorized
+Meaning: The server rejected my request because I provided the wrong password.
+
+Test 3: No credentials
+Status code: 401 Unauthorized
+Meaning: The server rejected my request because I did not provide any login credentials.
